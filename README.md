@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Priyanka 👋
 
-<!--
-**Priyankapra4/Priyankapra4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst | SQL | Python | Power BI | Excel
 
-Here are some ideas to get you started:
+I have a background in business development, operations and coordination, where I worked with business information, maintained records and supported reporting activities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am developing my skills in data analytics through practical projects and hands-on learning.
+
+### Technical Skills
+- SQL – Joins, CTEs, Aggregations and Window Functions
+- Python – Pandas and NumPy
+- Power BI – Data Cleaning, Visualisation and Dashboards
+- Excel – PivotTables, Lookups and Data Analysis
+
+### Projects
+
+**Python – Employee Project Analysis**
+Data analysis using Python and Pandas, including data cleaning, merging and project cost analysis.
+
+**Power BI – ShopNest Store Dashboard**
+Interactive dashboard project involving data cleaning, visualisation and business insights.
+
+**SQL – Data Analysis**
+SQL practice and analysis using joins, aggregations, CTEs and window functions.
+
+### Connect with Me
+[LinkedIn](https://www.linkedin.com/in/priyanka-avuduri/)
